@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback | Paradise Resort</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🌴 Paradise Resort</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="feedback.html" class="active">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header" style="background:url('../images/Feedback.jpg') center/cover no-repeat;">
+    <div class="overlay">
+      <h1>Guest Feedback</h1>
+      <p>We value your opinions and experiences.</p>
+    </div>
+  </section>
+
+  <section class="feedback-form">
+    <h2>Share Your Experience</h2>
+    <form>
+      <label>Name:</label>
+      <input type="text" placeholder="Enter your name" required>
+
+      <label>Email:</label>
+      <input type="email" placeholder="Enter your email" required>
+
+      <label>Rating:</label>
+      <select required>
+        <option>⭐⭐⭐⭐⭐ Excellent</option>
+        <option>⭐⭐⭐⭐ Very Good</option>
+        <option>⭐⭐⭐ Good</option>
+        <option>⭐⭐ Average</option>
+        <option>⭐ Poor</option>
+      </select>
+
+      <label>Your Feedback:</label>
+      <textarea rows="5" placeholder="Write your feedback here..." required></textarea>
+
+      <button type="submit" class="btn">Submit Feedback</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Paradise Resort | Designed by You 🌊</p>
+  </footer>
+</body>
+</html>

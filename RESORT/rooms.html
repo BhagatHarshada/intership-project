@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rooms | Paradise Resort</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🌴 Paradise Resort</div>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html" class="active">Rooms</a></li>
+        <li><a href="amenities.html">Amenities</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-header" style="background:url('../images/rooms-bg.jpg') center/cover no-repeat;">
+    <div class="overlay">
+      <h1>Our Luxury Rooms</h1>
+      <p>Comfort, elegance, and spectacular views await you.</p>
+    </div>
+  </section>
+
+  <section class="room-list">
+    <div class="room-card" data-room="Deluxe Ocean View">
+      <div class="room-media">
+        <img src="images/room1.jpg" alt="Deluxe Ocean View with balcony and sea view">
+        <div class="price-badge">₹12,000<span class="per-night">/night</span></div>
+      </div>
+      <div class="card-content">
+        <h3>Deluxe Ocean View</h3>
+        <p class="muted">Enjoy panoramic sea views, a private balcony, and luxury bedding.</p>
+        <ul class="room-features">
+          <li>Private balcony</li>
+          <li>King-size bed</li>
+          <li>Free Wi-Fi & Smart TV</li>
+        </ul>
+        <div class="card-actions">
+          <a href="#" class="btn book-btn" data-room-name="Deluxe Ocean View">Book Now</a>
+          <a href="contact.html?room=Deluxe+Ocean+View" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-card" data-room="Executive Suite">
+      <div class="room-media">
+        <img src="images/room2.jpg" alt="Executive Suite with jacuzzi">
+        <div class="price-badge">₹18,000<span class="per-night">/night</span></div>
+      </div>
+      <div class="card-content">
+        <h3>Executive Suite</h3>
+        <p class="muted">Spacious suite with a living area, jacuzzi, and elegant interiors.</p>
+        <ul class="room-features">
+          <li>Living area & dining</li>
+          <li>Private jacuzzi</li>
+          <li>Butler service on request</li>
+        </ul>
+        <div class="card-actions">
+          <a href="#" class="btn book-btn" data-room-name="Executive Suite">Book Now</a>
+          <a href="contact.html?room=Executive+Suite" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="room-card" data-room="Family Villa">
+      <div class="room-media">
+        <img src="images/room3.jpg" alt="Family Villa with private garden and pool access">
+        <div class="price-badge">₹22,000<span class="per-night">/night</span></div>
+      </div>
+      <div class="card-content">
+        <h3>Family Villa</h3>
+        <p class="muted">Perfect for families — two bedrooms, private garden, and pool access.</p>
+        <ul class="room-features">
+          <li>Two bedrooms</li>
+          <li>Private garden</li>
+          <li>Direct pool access</li>
+        </ul>
+        <div class="card-actions">
+          <a href="#" class="btn book-btn" data-room-name="Family Villa">Book Now</a>
+          <a href="contact.html?room=Family+Villa" class="btn btn-outline">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Modal -->
+  <div class="modal" id="bookingModal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" aria-label="Close booking form">×</button>
+      <h2 id="modalTitle">Book: <span id="modalRoomName">Room</span></h2>
+      <form id="bookingForm">
+        <input type="hidden" name="roomType" id="formRoomType" value="">
+        <label>
+          Full name
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+        <label>
+          Check-in
+          <input type="date" name="checkin" required>
+        </label>
+        <label>
+          Check-out
+          <input type="date" name="checkout" required>
+        </label>
+        <label>
+          Guests
+          <select name="guests">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4+</option>
+          </select>
+        </label>
+        <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap;">
+          <button type="submit" class="btn">Confirm Booking</button>
+          <button type="button" class="btn btn-outline modal-close">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="confirmation" id="confirmation" role="status" aria-live="polite"></div>
+
+  <footer>
+    <p>&copy; 2025 Paradise Resort | Designed by You 🌊</p>
+  </footer>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

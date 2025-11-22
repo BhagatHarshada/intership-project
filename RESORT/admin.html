@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Bookings Admin | Paradise Resort</title>
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .admin-container { padding: 40px; }
+    table { width:100%; border-collapse: collapse; }
+    th, td { padding: 10px; border: 1px solid #e6e6e6; text-align: left; }
+    th { background: #f7f7f7; }
+    .small { font-size: 0.9rem; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">🌴 Paradise Resort - Admin</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="rooms.html">Rooms</a></li>
+        <li><a href="admin.html" class="active">Bookings</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="admin-container">
+    <h1>Bookings</h1>
+    <p class="small">This page lists stored bookings (from SQLite or JSON fallback).</p>
+    <div id="status">Loading…</div>
+    <div id="table-wrap"></div>
+  </main>
+
+  <script src="js/admin.js" defer></script>
+</body>
+</html>
